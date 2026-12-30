@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>多 Agent 研究助手</title>
+<link rel="stylesheet" href="/static/styles.css"></head><body>
+<header><h1>多 Agent 研究助手</h1><p>Planner 分解 DAG · Researcher 并行检索 · Writer 带引用成文 · Critic 审查修订。知识库为虚构示例。</p></header>
+<main>
+<section class="card"><label for="q">研究问题</label>
+<input id="q" value="星桥市智慧交通试点如何改善拥堵，效果和风险是什么？">
+<label class="chk"><input type="checkbox" id="fault"> 注入伪造引用故障（演示 Critic 修订轮次）</label>
+<button id="run">开始研究</button> <button id="eval">运行评测（10 题）</button>
+<p id="status"></p></section>
+<section class="card"><h2>DAG 进度</h2><div id="dag"></div></section>
+<section class="card"><h2>研究报告</h2><pre id="report">尚未运行</pre></section>
+<section class="card"><h2>证据库与引用</h2><div id="evidence"></div></section>
+<section class="card"><h2>Critic 审查</h2><pre id="critic"></pre></section>
+<section class="card"><h2>轨迹回放</h2><pre id="replay"></pre></section>
+<section class="card"><h2>评测结果</h2><pre id="evalout"></pre></section>
+</main><script src="/static/app.js"></script></body></html>

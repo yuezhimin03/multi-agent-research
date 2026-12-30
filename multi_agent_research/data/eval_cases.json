@@ -1,0 +1,105 @@
+{
+  "note": "虚构评测集，知识库为虚构示例",
+  "cases": [
+    {
+      "id": "eval-01",
+      "question": "星桥市智慧交通试点如何改善拥堵，效果和风险是什么？",
+      "expected_doc": "doc-traffic",
+      "expected_keywords": [
+        "通行时间",
+        "准点率",
+        "隐私"
+      ]
+    },
+    {
+      "id": "eval-02",
+      "question": "青岚能源储能调度如何应对光伏波动？",
+      "expected_doc": "doc-storage",
+      "expected_keywords": [
+        "弃光率",
+        "峰值负荷",
+        "电池衰减"
+      ]
+    },
+    {
+      "id": "eval-03",
+      "question": "云杉农业传感器网络怎样节水灌溉？",
+      "expected_doc": "doc-agri",
+      "expected_keywords": [
+        "用水量",
+        "土壤湿度",
+        "校准漂移"
+      ]
+    },
+    {
+      "id": "eval-04",
+      "question": "海岱水务如何检测管网漏损？",
+      "expected_doc": "doc-water",
+      "expected_keywords": [
+        "漏损率",
+        "夜间最小流量",
+        "误报"
+      ]
+    },
+    {
+      "id": "eval-05",
+      "question": "明州医疗分诊助手的收益与风险是什么？",
+      "expected_doc": "doc-medical",
+      "expected_keywords": [
+        "召回率",
+        "误分诊",
+        "幻觉"
+      ]
+    },
+    {
+      "id": "eval-06",
+      "question": "启明教育自适应练习效果如何？",
+      "expected_doc": "doc-edu",
+      "expected_keywords": [
+        "知识点图谱",
+        "平均分",
+        "题库质量"
+      ]
+    },
+    {
+      "id": "eval-07",
+      "question": "澜江物流路径优化能带来什么改善？",
+      "expected_doc": "doc-logistics",
+      "expected_keywords": [
+        "总里程",
+        "准时率",
+        "时间窗"
+      ]
+    },
+    {
+      "id": "eval-08",
+      "question": "雾岛旅游客流预测如何减少排队？",
+      "expected_doc": "doc-tourism",
+      "expected_keywords": [
+        "预测误差",
+        "排队时间",
+        "天气"
+      ]
+    },
+    {
+      "id": "eval-09",
+      "question": "栖凤社区养老监测如何发现异常？",
+      "expected_doc": "doc-elderly",
+      "expected_keywords": [
+        "发现时间",
+        "误报",
+        "隐私"
+      ]
+    },
+    {
+      "id": "eval-10",
+      "question": "衡山制造视觉质检效果与局限是什么？",
+      "expected_doc": "doc-factory",
+      "expected_keywords": [
+        "漏检率",
+        "复核",
+        "光照"
+      ]
+    }
+  ]
+}

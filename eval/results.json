@@ -1,0 +1,114 @@
+{
+  "cases": [
+    {
+      "id": "eval-01",
+      "question": "星桥市智慧交通试点如何改善拥堵，效果和风险是什么？",
+      "subtask_completion": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "keyword_hit_rate": 0.6666666666666666,
+      "expected_doc_retrieved": true,
+      "critic_passed": true
+    },
+    {
+      "id": "eval-02",
+      "question": "青岚能源储能调度如何应对光伏波动？",
+      "subtask_completion": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "keyword_hit_rate": 1.0,
+      "expected_doc_retrieved": true,
+      "critic_passed": true
+    },
+    {
+      "id": "eval-03",
+      "question": "云杉农业传感器网络怎样节水灌溉？",
+      "subtask_completion": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "keyword_hit_rate": 1.0,
+      "expected_doc_retrieved": true,
+      "critic_passed": true
+    },
+    {
+      "id": "eval-04",
+      "question": "海岱水务如何检测管网漏损？",
+      "subtask_completion": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "keyword_hit_rate": 1.0,
+      "expected_doc_retrieved": true,
+      "critic_passed": true
+    },
+    {
+      "id": "eval-05",
+      "question": "明州医疗分诊助手的收益与风险是什么？",
+      "subtask_completion": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "keyword_hit_rate": 0.3333333333333333,
+      "expected_doc_retrieved": true,
+      "critic_passed": true
+    },
+    {
+      "id": "eval-06",
+      "question": "启明教育自适应练习效果如何？",
+      "subtask_completion": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "keyword_hit_rate": 1.0,
+      "expected_doc_retrieved": true,
+      "critic_passed": true
+    },
+    {
+      "id": "eval-07",
+      "question": "澜江物流路径优化能带来什么改善？",
+      "subtask_completion": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "keyword_hit_rate": 1.0,
+      "expected_doc_retrieved": true,
+      "critic_passed": true
+    },
+    {
+      "id": "eval-08",
+      "question": "雾岛旅游客流预测如何减少排队？",
+      "subtask_completion": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "keyword_hit_rate": 1.0,
+      "expected_doc_retrieved": true,
+      "critic_passed": true
+    },
+    {
+      "id": "eval-09",
+      "question": "栖凤社区养老监测如何发现异常？",
+      "subtask_completion": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "keyword_hit_rate": 0.3333333333333333,
+      "expected_doc_retrieved": true,
+      "critic_passed": true
+    },
+    {
+      "id": "eval-10",
+      "question": "衡山制造视觉质检效果与局限是什么？",
+      "subtask_completion": 1.0,
+      "citation_coverage": 1.0,
+      "citation_validity": 1.0,
+      "keyword_hit_rate": 1.0,
+      "expected_doc_retrieved": true,
+      "critic_passed": true
+    }
+  ],
+  "summary": {
+    "n_cases": 10,
+    "subtask_completion_rate": 1.0,
+    "citation_coverage_rate": 1.0,
+    "citation_validity_rate": 1.0,
+    "keyword_hit_rate": 0.8333,
+    "expected_doc_retrieval_rate": 1.0,
+    "critic_fault_detection_rate": 1.0,
+    "note": "虚构知识库与虚构评测集，仅验证系统机制，不代表真实世界效果"
+  }
+}
